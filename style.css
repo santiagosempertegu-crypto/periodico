@@ -1,0 +1,64 @@
+/* ===== ESTILO GENERAL ===== */
+body{
+  margin:0;
+  background:#f2f2f2;
+  font-family: Georgia, serif;
+  color:#222;
+}
+
+/* ===== CONTENEDOR ===== */
+.contenedor{
+  max-width:900px;
+  margin:40px auto;
+  background:white;
+  padding:50px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.08);
+  border-top:8px solid #c40000;
+}
+
+/* ===== TITULO ===== */
+h1{
+  font-size:44px;
+  margin-bottom:15px;
+  line-height:1.2;
+}
+
+/* Línea roja decorativa */
+.linea{
+  width:100px;
+  height:5px;
+  background:#c40000;
+  margin:20px 0;
+}
+
+/* ===== IMAGEN ===== */
+img{
+  width:100%;
+  height:auto;
+  margin:30px 0;
+  border-radius:6px;
+}
+
+/* ===== TEXTO ===== */
+p{
+  font-size:20px;
+  line-height:1.8;
+  text-align:justify;
+  margin-bottom:25px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width:768px){
+  .contenedor{
+    margin:15px;
+    padding:25px;
+  }
+
+  h1{
+    font-size:30px;
+  }
+
+  p{
+    font-size:18px;
+  }
+}
